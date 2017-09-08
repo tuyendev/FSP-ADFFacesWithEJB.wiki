@@ -1,1 +1,1 @@
-_@Copyleft :copyright: tuyendev | [NTT Studio] (https://tuyendev.com/)_
+_@Copyleft :copyright: tuyendev | [NTT Studio](https://tuyendev.com/)_
