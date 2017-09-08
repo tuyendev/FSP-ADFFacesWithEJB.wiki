@@ -37,8 +37,8 @@ A client view is a interaction of client to session bean
    - No-interface client view
 
 :two: **Local interface client view**
-- We often use local interface when Session Bean and client run on a JVM (Like Tomcat, webLogic, etc)
-- 
+- We often use local interface when Session Bean and client run together on a JVM (Like Tomcat, webLogic, etc)
+- Local client view 
 
 
 
